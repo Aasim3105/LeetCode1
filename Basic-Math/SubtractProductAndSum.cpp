@@ -17,3 +17,10 @@ public:
         return prod - sum;
     }
 };
+
+int main() 
+{
+    Solution s1; 
+    cout << s1.subtractProductAndSum(1234) << endl;
+    return 0;
+}
