@@ -3,20 +3,14 @@ using namespace std;
 
 class Solution {
 public:
-    int hammingWeight(int n) {
+    int reverse(int x) {
         
-        int count = 0;
-
-        while(n != 0){
-            n = n & (n-1);
-            count++;
-        }
-        return count;
     }
 };
 int main(){
     
     Solution s1; 
-    cout << s1.hammingWeight(11) << endl;
+    cout << s1.re
+    (11) << endl;
     return 0;
 }
